@@ -10,6 +10,6 @@ Existen varias maneras de prestar un ejemplar:
 ##¿Cómo devolver un ejemplar?
 Existen varias maneras de devolver un ejemplar:
 
--Buscar el usuario en "Buscar usuarios", entrar al mismo y elegir *"Devolver"* en la lista de préstamos
+*Buscar el usuario en "Buscar usuarios", entrar al mismo y elegir *"Devolver"* en la lista de préstamos
 
--Entrar a devolver y elegir el ejemplar a devolver.
+*Entrar a devolver y elegir el ejemplar a devolver.
