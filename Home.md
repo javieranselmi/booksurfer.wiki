@@ -15,5 +15,9 @@ Un **ejemplar** representa la copia física de un ejemplar. Está relacionado a 
 ##Préstamo (loan) 
 Un **préstamo** es una entidad que representa el préstamo de un ejemplar a un socio. Los préstamos se realizan un día determinado. El préstamo queda abierto (con fecha de devolución nula) hasta que el socio devuelve el ejemplar. Puede ser DOMICILIARIO o LOCAL.
 
-##Préstamo
-Un **préstamo** es una entidad que representa el préstamo de un ejemplar a un socio. Los préstamos se realizan un día determinado. El préstamo queda abierto (con fecha de devolución nula) hasta que el socio devuelve el ejemplar. Puede ser DOMICILIARIO o LOCAL.
+##Socio (member)
+Un **socio** es una entidad que representa un socio o miembro de la biblioteca. Un socio puede pedir prestado y devolver ejemplares. 
+Nótese aquí la diferencia con usuario: el usuario es el empleado de la biblioteca que utiliza el sistema, el socio es un cliente de la biblioteca que retira y devuelve ejemplares).
+
+##Usuario (user)
+Un **usuario** es una entidad que representa al empleado de la biblioteca, que es quien maneja el sistema. Puede crear su usuario y contraseña para utilizar el sistema.
