@@ -1,6 +1,4 @@
-#Introducción
-
-BookSurfer es una aplicación diseñada para la gestión de libros y préstamos en una biblioteca estándar. Se le permite a un usuario de la biblioteca registrar préstamos, devoluciones y altas/bajas/modificaciones de libros, ejemplares, autores, socios, etc.
+#Entidades
 
 ##Libro (book) 
 Un **libro** (book) es una entidad abstracta que representa un único libro, pero no a un sólo libro físico (**ejemplar**) sino . Por ejemplo, si la biblioteca tiene varios ejemplares del libro *El Aleph*, el sistema se refiere a *El Aleph* como un único libro.
